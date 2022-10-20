@@ -14,4 +14,19 @@ The bounty consist of the following elements.
 * **Experience** - Expected experience level for completing the bounty.
 
 
+## Bounty Interactions
+
+### Funding bounty
+It is possible to start funding bounties based on your interest, on benefit. 
+The fundings are based on the token address added by the starter of the bounty. 
+You need to make sure that the tokens are available on the right network. 
+The suggested fee on the bounty is leading for the payout amount. 
+If the bounty funded is funded over the total amount of the estimated and negotiated  price, the price will be paid out based on the percentage filled. 
+
+### Proposal
+Solutions for the issues can be proposed to the bounty. Depending on the status of the contract [multiple or single workers]
+the funders of the contract can distribute their stacks on voting for proposals. The algorithm decides which one, or multiple workers are eligible for the bounty. 
+
+
+
 
