@@ -11,6 +11,8 @@ The bounty consist of the following elements.
 * **Acceptance Criteria** - Makes it clear for the bounty hunters what the requirements are for the completion of the bounty. 
 * **Contact Details** - Is a way to contact you directly for clarifications. 
 * **Time Commitment** - Expected time to complete the bounty. 
+
+***
 * **Experience** - Expected experience level for completing the bounty.
 
 
